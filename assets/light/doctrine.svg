@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 192" width="890" height="192" role="img" aria-label="Precision — the refusal to add anything that does not strengthen the structure.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 192" width="890" height="192" role="img" aria-label="Ambition — My enemies are many, my equals are none.">
   <defs>
     <style>
       .word { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 50px; font-weight: 400; letter-spacing: 0.015em; fill: #1A130F; }
       .phon { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 16px; letter-spacing: 0.03em; fill: #665A4B; }
-      .def { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 15.5px; letter-spacing: 0.015em; fill: #3F342A; }
-      .meta { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8.5px; letter-spacing: 0.22em; fill: #827563; }
+      .def { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 16px; font-style: italic; letter-spacing: 0.018em; fill: #3F342A; }
+      .meta { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8.5px; letter-spacing: 0.20em; fill: #827563; }
       .word-reveal { animation: editorialIn 1.1s ease-out both; }
       .period-settle { transform-box: fill-box; transform-origin: center; animation: periodInk 4.2s ease-in-out infinite; }
       @keyframes editorialIn { from { opacity: 0.85; } to { opacity: 1; } }
@@ -22,12 +22,12 @@
   <line x1="0" y1="0.5" x2="890" y2="0.5" stroke="#4E4333" stroke-width="0.65" stroke-opacity="0.42"/>
   <line x1="0" y1="191.5" x2="890" y2="191.5" stroke="#4E4333" stroke-width="0.65" stroke-opacity="0.42"/>
   <g class="word-reveal">
-    <text x="112" y="88" class="word">Precision</text>
-    <text x="114" y="117" class="phon">/prɪˈsɪʒ.ən/  <tspan font-style="italic" fill="#3F342A">noun</tspan></text>
-    <text x="114" y="148" class="def">the refusal to add anything that does not strengthen the structure.</text>
+    <text x="112" y="92" class="word">Ambition</text>
+    <line x1="114" y1="108" x2="188" y2="108" stroke="#4E4333" stroke-width="0.6" stroke-opacity="0.42"/>
+    <text x="114" y="136" class="def">My enemies are many, my equals are none.</text>
   </g>
-  <circle class="period-settle" cx="322" cy="84" r="3.4" fill="#A33325"/>
-  <text x="778" y="86" text-anchor="end" class="meta">DOCTRINE  ·  PLATE II</text>
-  <line x1="704" y1="98" x2="778" y2="98" stroke="#4E4333" stroke-width="0.6" stroke-opacity="0.42"/>
-  <text x="778" y="116" text-anchor="end" font-family="Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif" font-size="11.5" font-style="italic" fill="#665A4B">No ornament. No noise.</text>
+  <circle class="period-settle" cx="334" cy="88" r="3.4" fill="#A33325"/>
+  <text x="778" y="88" text-anchor="end" class="meta">VASCO  ·  COGITATION &amp; EXECUTION  ·  MMXXVI</text>
+  <line x1="628" y1="100" x2="778" y2="100" stroke="#4E4333" stroke-width="0.6" stroke-opacity="0.42"/>
+  <text x="778" y="118" text-anchor="end" font-family="Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif" font-size="11.5" font-style="italic" fill="#665A4B">Doctrine  ·  Plate II</text>
 </svg>

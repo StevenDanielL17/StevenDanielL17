@@ -757,13 +757,13 @@ def build_hero_banner(t: dict, data_uri: str) -> str:
 # ── 2. Stark Doctrine / Definition Plate (890 x 192) ──────────────────────────
 def build_doctrine(t: dict) -> str:
     w, h = 890, 192
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Precision — the refusal to add anything that does not strengthen the structure.">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Ambition — My enemies are many, my equals are none.">
   <defs>
     <style>
       .word {{ font-family: {SERIF}; font-size: 50px; font-weight: 400; letter-spacing: 0.015em; fill: {t["ink_primary"]}; }}
       .phon {{ font-family: {SERIF}; font-size: 16px; letter-spacing: 0.03em; fill: {t["ink_muted"]}; }}
-      .def {{ font-family: {SERIF}; font-size: 15.5px; letter-spacing: 0.015em; fill: {t["ink_secondary"]}; }}
-      .meta {{ font-family: {MONO}; font-size: 8.5px; letter-spacing: 0.22em; fill: {t["ink_subtle"]}; }}
+      .def {{ font-family: {SERIF}; font-size: 16px; font-style: italic; letter-spacing: 0.018em; fill: {t["ink_secondary"]}; }}
+      .meta {{ font-family: {MONO}; font-size: 8.5px; letter-spacing: 0.20em; fill: {t["ink_subtle"]}; }}
       .word-reveal {{ animation: editorialIn 1.1s ease-out both; }}
       .period-settle {{ transform-box: fill-box; transform-origin: center; animation: periodInk 4.2s ease-in-out infinite; }}
       @keyframes editorialIn {{ from {{ opacity: 0.85; }} to {{ opacity: 1; }} }}
@@ -781,14 +781,14 @@ def build_doctrine(t: dict) -> str:
   <line x1="0" y1="0.5" x2="{w}" y2="0.5" stroke="{t["rule"]}" stroke-width="0.65" stroke-opacity="{t["rule_op"]}"/>
   <line x1="0" y1="{h - 0.5}" x2="{w}" y2="{h - 0.5}" stroke="{t["rule"]}" stroke-width="0.65" stroke-opacity="{t["rule_op"]}"/>
   <g class="word-reveal">
-    <text x="112" y="88" class="word">Precision</text>
-    <text x="114" y="117" class="phon">/prɪˈsɪʒ.ən/  <tspan font-style="italic" fill="{t["ink_secondary"]}">noun</tspan></text>
-    <text x="114" y="148" class="def">the refusal to add anything that does not strengthen the structure.</text>
+    <text x="112" y="92" class="word">Ambition</text>
+    <line x1="114" y1="108" x2="188" y2="108" stroke="{t["rule"]}" stroke-width="0.6" stroke-opacity="{t["rule_op"]}"/>
+    <text x="114" y="136" class="def">My enemies are many, my equals are none.</text>
   </g>
-  <circle class="period-settle" cx="322" cy="84" r="3.4" fill="{t["vermilion"]}"/>
-  <text x="778" y="86" text-anchor="end" class="meta">DOCTRINE  ·  PLATE II</text>
-  <line x1="704" y1="98" x2="778" y2="98" stroke="{t["rule"]}" stroke-width="0.6" stroke-opacity="{t["rule_op"]}"/>
-  <text x="778" y="116" text-anchor="end" font-family="{SERIF}" font-size="11.5" font-style="italic" fill="{t["ink_muted"]}">No ornament. No noise.</text>
+  <circle class="period-settle" cx="334" cy="88" r="3.4" fill="{t["vermilion"]}"/>
+  <text x="778" y="88" text-anchor="end" class="meta">VASCO  ·  COGITATION &amp; EXECUTION  ·  MMXXVI</text>
+  <line x1="628" y1="100" x2="778" y2="100" stroke="{t["rule"]}" stroke-width="0.6" stroke-opacity="{t["rule_op"]}"/>
+  <text x="778" y="118" text-anchor="end" font-family="{SERIF}" font-size="11.5" font-style="italic" fill="{t["ink_muted"]}">Doctrine  ·  Plate II</text>
 </svg>
 '''
 

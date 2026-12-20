@@ -21,11 +21,11 @@
 
 <br /><br />
 
-<!-- PLATE II — STARK DOCTRINE / DEFINITION -->
+<!-- PLATE II — STARK DOCTRINE -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/doctrine.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/doctrine.svg" />
-  <img alt="Precision — the refusal to add anything that does not strengthen the structure." src="./assets/light/doctrine.svg" width="100%" />
+  <img alt="Ambition — My enemies are many, my equals are none." src="./assets/light/doctrine.svg" width="100%" />
 </picture>
 
 <br />
@@ -85,25 +85,29 @@
 
 <br />
 
-<!-- ARCHIVAL DOSSIER — NATIVE INTERACTIVE DRAWER (Zero JS, GitHub-safe) -->
+<!-- ARCHIVAL DOSSIER — FIELD NOTES (Open by default, Zero JS, GitHub-safe) -->
 <div align="left">
-<details>
-  <summary><sub><b>OPEN FIELD NOTES &nbsp;//&nbsp; TECHNICAL STACK &amp; ARCHITECTURE</b></sub></summary>
+<details open>
+  <summary><sub><b>FIELD NOTES &nbsp;//&nbsp; IDENTITY, ARSENAL &amp; CODE</b></sub></summary>
   <br />
 
-| Discipline | Focus | Core Instruments |
+> Started in UI/UX and full-stack, moved through AI agents, systems engineering, and quantitative modeling (Black-Scholes &amp; portfolio mechanics)—now driven to master everything the world has to offer. I ship autonomous agents, workflow automations, and custom tools.
+
+  <br />
+
+| Arena | Focus | Instruments |
 | :--- | :--- | :--- |
-| **AI & Systems Security** | Sandboxed microVMs, canary probing, exfiltration detection | `Python` · `E2B Firecracker` · `Docker` · `Shell` |
-| **Markets & On-Chain** | Perpetuals terminals, smart vaults, autonomous treasury agents | `Solidity` · `TypeScript` · `1inch` · `Base` |
-| **Backend & Restoration** | Legacy codebase recovery, APIs, performance tuning | `Python` · `Rust` · `Linux` · `Git` |
-| **Web & Interfaces** | Minimal editorial UI, real-time telemetry dashboards | `TypeScript` · `JavaScript` · `HTML` · `CSS` · `Figma` |
+| **AI &amp; Automation** | Autonomous agents, workflow automations, custom helper tools | `Python` · `AI Agents` · `Data Science` · `Automation` |
+| **Full-Stack &amp; Interfaces** | UI/UX, interactive 3D web, end-to-end engineering | `React` · `Three.js` · `TypeScript` · `Backend` |
+| **Systems, Quant &amp; On-Chain** | Systems languages, blockchain, financial modeling | `Rust` · `Go` · `C / C++` · `Java` · `Solidity` |
+| **Craft &amp; Humanities** | Testing, debugging, DevOps, and classical study | `DevOps` · `CodeRabbit` · `History` · `Geography` · `Philosophy` · `Literature` |
 
   <br />
 
-  **Operating Principles**
-  - **Simplicity holds under load.** Remove abstractions that do not earn their complexity.
-  - **Measure before tuning.** Every architectural decision traces back to observed data.
-  - **Build to outlast trends.** Clean interfaces, deterministic builds, and self-contained artifacts.
+  **Personal Code**
+  - **Unbounded ambition.** *“My enemies are many, my equals are none.”*
+  - **Polymathic grit.** Learn everything the world has to offer—across code, markets, history, and philosophy.
+  - **Bias to ship.** Build agents, automations, and tools that actually work in the wild.
 
 </details>
 </div>
