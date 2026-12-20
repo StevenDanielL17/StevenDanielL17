@@ -873,6 +873,65 @@ def build_campaign_plate(t: dict, c: dict) -> str:
 '''
 
 
+# ── 4b. Arsenal & Code Plate (890 x 248, Dark + Light) ────────────────────────
+def build_arsenal(t: dict) -> str:
+    w, h = 890, 248
+    items = [
+        (36, 128, "I.", "AUTONOMY", "Python · AI Agents · Data Science · Automation"),
+        (472, 128, "II.", "SYSTEMS & MARKETS", "Rust · Go · C / C++ · Java · Solidity · Quant"),
+        (36, 178, "III.", "INTERFACES", "TypeScript · React · Three.js · UI/UX · Backend"),
+        (472, 178, "IV.", "DISCIPLINE", "DevOps · CodeRabbit · History · Philosophy · Literature"),
+    ]
+    cells = []
+    for x, y, num, heading, stack in items:
+        cells.append(
+            f'<text x="{x}" y="{y}" class="a-num">{escape(num)}</text>'
+            f'<text x="{x + 30}" y="{y - 0.5}" class="a-hd">{escape(heading)}</text>'
+            f'<text x="{x + 30}" y="{y + 19}" class="a-st">{escape(stack)}</text>'
+        )
+    cells_svg = "\n  ".join(cells)
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Field Notes — Arsenal and Code: Interface to kernel. Markets to autonomous agents. No single lane.">
+  <defs>
+    <style>
+      .a-meta {{ font-family: {MONO}; font-size: 8.5px; font-weight: 500; letter-spacing: 0.22em; fill: {t["ink_muted"]}; }}
+      .a-meta-r {{ font-family: {MONO}; font-size: 8.5px; font-weight: 500; letter-spacing: 0.22em; fill: {t["ink_subtle"]}; }}
+      .a-thesis {{ font-family: {SERIF}; font-size: 19.5px; font-weight: 400; letter-spacing: 0.015em; fill: {t["ink_primary"]}; }}
+      .a-num {{ font-family: {SERIF}; font-size: 13.5px; font-style: italic; fill: {t["vermilion"]}; }}
+      .a-hd {{ font-family: {MONO}; font-size: 9.5px; font-weight: 600; letter-spacing: 0.20em; fill: {t["ink_primary"]}; }}
+      .a-st {{ font-family: {MONO}; font-size: 9.2px; letter-spacing: 0.025em; fill: {t["ink_secondary"]}; }}
+      .a-maxim {{ font-family: {SERIF}; font-size: 12.6px; font-style: italic; letter-spacing: 0.025em; fill: {t["ink_secondary"]}; }}
+    </style>
+  </defs>
+
+  <!-- Quiet gallery-matted surface (no heavy boxes) -->
+  <rect width="{w}" height="{h}" fill="{t["plate"]}"/>
+  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" fill="none" stroke="{t["rule"]}" stroke-width="0.75" stroke-opacity="{t["rule_op"]}"/>
+  <rect x="10" y="10" width="{w - 20}" height="{h - 20}" fill="none" stroke="{t["mat_rule"]}" stroke-width="0.4" stroke-opacity="{t["mat_op"]}"/>
+  <line x1="36" y1="0.8" x2="78" y2="0.8" stroke="{t["vermilion"]}" stroke-width="1.6"/>
+
+  <!-- 1. Top Folio Header -->
+  <text x="36" y="34" class="a-meta">FIELD NOTES  ·  ARSENAL &amp; CODE</text>
+  <text x="{w - 36}" y="34" text-anchor="end" class="a-meta-r">POLYMATHIC EXECUTION</text>
+  <line x1="36" y1="45" x2="{w - 36}" y2="45" stroke="{t["rule"]}" stroke-width="0.55" stroke-opacity="{t["rule_op"]}"/>
+
+  <!-- 2. Thesis Line -->
+  <line x1="36" y1="76" x2="64" y2="76" stroke="{t["vermilion"]}" stroke-width="1.5"/>
+  <text x="78" y="81.5" class="a-thesis">Interface to kernel. Markets to autonomous agents. No single lane.</text>
+
+  <!-- 3. 2x2 Hairline Matrix -->
+  <line x1="36" y1="102" x2="{w - 36}" y2="102" stroke="{t["rule"]}" stroke-width="0.5" stroke-opacity="{t["rule_op"]}"/>
+  <line x1="445" y1="112" x2="445" y2="196" stroke="{t["rule"]}" stroke-width="0.55" stroke-opacity="{t["rule_op"]}"/>
+  <line x1="36" y1="156" x2="{w - 36}" y2="156" stroke="{t["rule"]}" stroke-width="0.4" stroke-opacity="0.28"/>
+  {cells_svg}
+
+  <!-- 4. Bottom Hairline Strip -->
+  <line x1="36" y1="208" x2="{w - 36}" y2="208" stroke="{t["rule"]}" stroke-width="0.55" stroke-opacity="{t["rule_op"]}"/>
+  <text x="445" y="229" text-anchor="middle" class="a-maxim">“My enemies are many, my equals are none.”<tspan fill="{t["vermilion"]}">  ·  </tspan>Master the whole board.<tspan fill="{t["vermilion"]}">  ·  </tspan>Ship what endures.</text>
+</svg>
+'''
+
+
 # ── 5. Animated Antique Bone-Parchment Campaign Survey Map (890 x 334) ────────
 def _river_curve(seed: int, y_base: float, amp: float, width: float = 890) -> str:
     pts = []
@@ -1288,6 +1347,7 @@ def emit_theme(theme: dict, out_dir: Path, data: dict, grid: list[list[int]],
             theme, data["total_commits"], data["repo_count"],
             data["primary_stack"], cur_streak, longest_streak
         ),
+        "arsenal.svg": build_arsenal(theme),
         "tactical-map.svg": build_tactical_map(
             theme, grid, col_dates, data["total_commits"],
             cur_streak, longest_streak, peak_val, peak_rc

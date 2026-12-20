@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 248" width="890" height="248" role="img" aria-label="Field Notes — Arsenal and Code: Interface to kernel. Markets to autonomous agents. No single lane.">
+  <defs>
+    <style>
+      .a-meta { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8.5px; font-weight: 500; letter-spacing: 0.22em; fill: #9B9482; }
+      .a-meta-r { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8.5px; font-weight: 500; letter-spacing: 0.22em; fill: #6E6150; }
+      .a-thesis { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 19.5px; font-weight: 400; letter-spacing: 0.015em; fill: #F6F0E2; }
+      .a-num { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 13.5px; font-style: italic; fill: #9E3424; }
+      .a-hd { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.20em; fill: #F6F0E2; }
+      .a-st { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 9.2px; letter-spacing: 0.025em; fill: #B5AEA1; }
+      .a-maxim { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 12.6px; font-style: italic; letter-spacing: 0.025em; fill: #B5AEA1; }
+    </style>
+  </defs>
+
+  <!-- Quiet gallery-matted surface (no heavy boxes) -->
+  <rect width="890" height="248" fill="#14100E"/>
+  <rect x="0.5" y="0.5" width="889" height="247" fill="none" stroke="#4E4333" stroke-width="0.75" stroke-opacity="0.58"/>
+  <rect x="10" y="10" width="870" height="228" fill="none" stroke="#DEDAD2" stroke-width="0.4" stroke-opacity="0.13"/>
+  <line x1="36" y1="0.8" x2="78" y2="0.8" stroke="#9E3424" stroke-width="1.6"/>
+
+  <!-- 1. Top Folio Header -->
+  <text x="36" y="34" class="a-meta">FIELD NOTES  ·  ARSENAL &amp; CODE</text>
+  <text x="854" y="34" text-anchor="end" class="a-meta-r">POLYMATHIC EXECUTION</text>
+  <line x1="36" y1="45" x2="854" y2="45" stroke="#4E4333" stroke-width="0.55" stroke-opacity="0.58"/>
+
+  <!-- 2. Thesis Line -->
+  <line x1="36" y1="76" x2="64" y2="76" stroke="#9E3424" stroke-width="1.5"/>
+  <text x="78" y="81.5" class="a-thesis">Interface to kernel. Markets to autonomous agents. No single lane.</text>
+
+  <!-- 3. 2x2 Hairline Matrix -->
+  <line x1="36" y1="102" x2="854" y2="102" stroke="#4E4333" stroke-width="0.5" stroke-opacity="0.58"/>
+  <line x1="445" y1="112" x2="445" y2="196" stroke="#4E4333" stroke-width="0.55" stroke-opacity="0.58"/>
+  <line x1="36" y1="156" x2="854" y2="156" stroke="#4E4333" stroke-width="0.4" stroke-opacity="0.28"/>
+  <text x="36" y="128" class="a-num">I.</text><text x="66" y="127.5" class="a-hd">AUTONOMY</text><text x="66" y="147" class="a-st">Python · AI Agents · Data Science · Automation</text>
+  <text x="472" y="128" class="a-num">II.</text><text x="502" y="127.5" class="a-hd">SYSTEMS &amp; MARKETS</text><text x="502" y="147" class="a-st">Rust · Go · C / C++ · Java · Solidity · Quant</text>
+  <text x="36" y="178" class="a-num">III.</text><text x="66" y="177.5" class="a-hd">INTERFACES</text><text x="66" y="197" class="a-st">TypeScript · React · Three.js · UI/UX · Backend</text>
+  <text x="472" y="178" class="a-num">IV.</text><text x="502" y="177.5" class="a-hd">DISCIPLINE</text><text x="502" y="197" class="a-st">DevOps · CodeRabbit · History · Philosophy · Literature</text>
+
+  <!-- 4. Bottom Hairline Strip -->
+  <line x1="36" y1="208" x2="854" y2="208" stroke="#4E4333" stroke-width="0.55" stroke-opacity="0.58"/>
+  <text x="445" y="229" text-anchor="middle" class="a-maxim">“My enemies are many, my equals are none.”<tspan fill="#9E3424">  ·  </tspan>Master the whole board.<tspan fill="#9E3424">  ·  </tspan>Ship what endures.</text>
+</svg>

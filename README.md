@@ -85,32 +85,12 @@
 
 <br />
 
-<!-- ARCHIVAL DOSSIER — FIELD NOTES (Open by default, Zero JS, GitHub-safe) -->
-<div align="left">
-<details open>
-  <summary><sub><b>FIELD NOTES &nbsp;//&nbsp; IDENTITY, ARSENAL &amp; CODE</b></sub></summary>
-  <br />
-
-> Started in UI/UX and full-stack, moved through AI agents, systems engineering, and quantitative modeling (Black-Scholes &amp; portfolio mechanics)—now driven to master everything the world has to offer. I ship autonomous agents, workflow automations, and custom tools.
-
-  <br />
-
-| Arena | Focus | Instruments |
-| :--- | :--- | :--- |
-| **AI &amp; Automation** | Autonomous agents, workflow automations, custom helper tools | `Python` · `AI Agents` · `Data Science` · `Automation` |
-| **Full-Stack &amp; Interfaces** | UI/UX, interactive 3D web, end-to-end engineering | `React` · `Three.js` · `TypeScript` · `Backend` |
-| **Systems, Quant &amp; On-Chain** | Systems languages, blockchain, financial modeling | `Rust` · `Go` · `C / C++` · `Java` · `Solidity` |
-| **Craft &amp; Humanities** | Testing, debugging, DevOps, and classical study | `DevOps` · `CodeRabbit` · `History` · `Geography` · `Philosophy` · `Literature` |
-
-  <br />
-
-  **Personal Code**
-  - **Unbounded ambition.** *“My enemies are many, my equals are none.”*
-  - **Polymathic grit.** Learn everything the world has to offer—across code, markets, history, and philosophy.
-  - **Bias to ship.** Build agents, automations, and tools that actually work in the wild.
-
-</details>
-</div>
+<!-- FIELD NOTES — CUSTOM SVG ARSENAL & CODE PLATE -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/arsenal.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/arsenal.svg" />
+  <img alt="Field Notes — Arsenal &amp; Code: Interface to kernel. Markets to autonomous agents. No single lane." src="./assets/light/arsenal.svg" width="100%" />
+</picture>
 
 <br /><br />
 
