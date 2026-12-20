@@ -1,0 +1,12 @@
+# Keep only the original painting source (reference/napoleon-ref.png) for CI rebuilds.
+reference/ref_*.mp4
+reference/ref_*.info.json
+reference/ref_*.vtt
+reference/frames/
+reference/sheet_*.png
+
+# Local preview/OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

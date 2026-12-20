@@ -1,0 +1,42 @@
+name: Update Imperial Dossier
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Daily at 00:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-dossier:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image optimizer
+        run: pip install --quiet pillow
+
+      - name: Regenerate live dark, light & repo-header SVGs
+        env:
+          GH_USERNAME: StevenDanielL17
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/build_dossier.py
+
+      - name: Commit updated assets if changed
+        run: |
+          if git diff --quiet assets/ repo-headers/; then
+            echo "No dossier changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ repo-headers/
+          git commit -m "chore(dossier): refresh live telemetry and campaign survey"
+          git push

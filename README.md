@@ -1,116 +1,170 @@
-[![MasterHead](https://raw.githubusercontent.com/StevenDanielL17/AboutDan/main/Assests/porsche.gif)](https://github.com/StevenDanielL17)
+<!--
+  THE IMPERIAL DOSSIER — V4 "The Museum Monograph" (Production)
+  Repository: https://github.com/StevenDanielL17/StevenDanielL17
 
-<h1 align="center">Hi 👋, I'm Dan</h1>
-<h3 align="center">DAN // GT3 RS | Systems Engineer • Web Architect • Code Restoration</h3>
-
-<img align="right" alt="Porsche" width="400" src="https://raw.githubusercontent.com/StevenDanielL17/AboutDan/main/Assests/posh.jpg" style="margin-left: 20px;">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=StevenDanielL17&label=Profile%20views&color=D50000&style=flat" alt="StevenDanielL17" /> </p>
-
-I build precise, reliable systems — from low-level Rust tooling to clean web interfaces. My specialty is **bringing dead, broken, or abandoned codebases back to life** and making them stable, fast, and maintainable. Just like a classic 911 restoration: strip it down, tune the engine, and make it fly.
-
-- 🔧 I specialize in **Code Restoration & Debugging**
-
-- 🏎️ Currently building **Rust CLI Tools & Web Automation**
-
-- 💬 Ask me about **Rust, Web Development, System Optimization**
-
-- 📫 How to reach me **lstevendaniel43@gmail.com**
-
-- ⚡ Fun fact **I approach code like a mechanic approaches a GT2 RS engine**
-
-<br clear="both" />
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/stevendaniell" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="stevendaniell" height="30" width="40" /></a>
-<a href="https://github.com/StevenDanielL17" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="StevenDanielL17" height="30" width="40" /></a>
-</p>
-
----
-
-## 🛠️ The Engine Bay | Technical Skills
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### **Systems & Backend**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=rust" alt="rust" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/>
-</p>
-
-- Rust
-- Operating System Fundamentals
-- Low-level Programming
-- CLI Tools & Utilities
-- Python (algorithms, automation)
-
-### **Cybersecurity**
-- Security Best Practices
-- Vulnerability Awareness
-
-</td>
-<td width="50%" valign="top">
-
-### **Web Development**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-</p>
-
-- HTML
-- CSS
-- JavaScript
-- Responsive UI Layouts
-- Component Design
-
-### **Design**
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-</p>
-
-- Figma (UI layouts, dashboards)
-- Modern Minimalist UI
-- Clean Visual Aesthetic
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 Freelance Services
-
-| **Service Class** | **Description** |
-| :--- | :--- |
-| 🔧 **Code Restoration** | Diagnosing & fixing critical issues in abandoned codebases. |
-| 🌐 **Web Development** | Landing pages, UI builds, responsive layouts. |
-| ⚙️ **Automation Scripts** | Python & JavaScript automation solutions. |
-| 🛠️ **Debugging** | Deep system debugging and optimization. |
-| 🏗️ **Rust Tooling** | CLI utilities and system-level tools. |
-| 🎨 **UI Layout / Figma Design** | Modern, clean interface design. |
-| 🧹 **System Cleanup** | Code optimization and performance tuning. |
-
----
-
-## 📊 Telemetry Data
-
-[![Sarthak's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=StevenDanielL17&theme=high-contrast&bg_color=0d1117&color=D50000&line=D50000&point=e0e0e0&area=true&hide_border=true)](https://github.com/StevenDanielL17)
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=StevenDanielL17&show_icons=true&locale=en&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=D50000&icon_color=e0e0e0&text_color=ffffff" alt="StevenDanielL17" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=StevenDanielL17&show_icons=true&locale=en&theme=radical&hide_border=true&bg_color=0d1117&title_color=D50000&icon_color=e0e0e0&text_color=ffffff" alt="StevenDanielL17" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=StevenDanielL17&theme=radical&hide_border=true&background=0d1117&ring=D50000&fire=D50000&currStreakLabel=e0e0e0" alt="StevenDanielL17" /></p>
-
----
+  Self-updating daily via .github/workflows/update-dossier.yml.
+  All 34 SVGs (13 dark + 13 light + 8 repo headers) are 100% self-contained:
+    - Zero <foreignObject>, zero <script>, zero external font/HTTP requests.
+    - Full @media (prefers-reduced-motion: reduce) guards on every animation.
+    - Original 1801 Jacques-Louis David oil painting (reference/napoleon-ref.png)
+      is Base64-embedded into both hero-banner variants by scripts/build_dossier.py.
+-->
 
 <div align="center">
-  <sub>Built with precision. Engineered for performance. 🏁</sub>
+
+<!-- PLATE I — HERO (1801 David Malmaison Oil Painting + Living Motion) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero-banner.svg" />
+  <img alt="VASCO — Systems Architecture · Applied Engineering" src="./assets/light/hero-banner.svg" width="100%" />
+</picture>
+
+<br /><br />
+
+<!-- PLATE II — STARK DOCTRINE / DEFINITION -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/doctrine.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/doctrine.svg" />
+  <img alt="Precision — the refusal to add anything that does not strengthen the structure." src="./assets/light/doctrine.svg" width="100%" />
+</picture>
+
+<br />
+
+<!-- LEDGER — LIVE HAIRLINE METRICS STRIP -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ledger.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/ledger.svg" />
+  <img alt="Live Ledger — Contributions, Public Repos, Primary Stack, Streak" src="./assets/light/ledger.svg" width="100%" />
+</picture>
+
+<br /><br />
+
+<!-- PLATE III — FLAGSHIP CAMPAIGNS (2x2 Gallery-Matted Grid) -->
+<table border="0" cellspacing="0" cellpadding="6" width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/StevenDanielL17/Detonate">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/campaign-1.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/light/campaign-1.svg" />
+          <img alt="I. Detonate — Isolated microVM detonation chamber for MCP servers" src="./assets/light/campaign-1.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/StevenDanielL17/Argus">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/campaign-2.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/light/campaign-2.svg" />
+          <img alt="II. Argus — Real-time perpetuals market intelligence terminal" src="./assets/light/campaign-2.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/StevenDanielL17/pokemon-agent">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/campaign-3.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/light/campaign-3.svg" />
+          <img alt="III. pokemon-agent — On-chain evolving autonomous agent" src="./assets/light/campaign-3.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/StevenDanielL17/sigma86">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/campaign-4.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/light/campaign-4.svg" />
+          <img alt="IV. sigma86 — Volatility-aware 1inch smart vault" src="./assets/light/campaign-4.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- ARCHIVAL DOSSIER — NATIVE INTERACTIVE DRAWER (Zero JS, GitHub-safe) -->
+<div align="left">
+<details>
+  <summary><sub><b>OPEN FIELD NOTES &nbsp;//&nbsp; TECHNICAL STACK &amp; ARCHITECTURE</b></sub></summary>
+  <br />
+
+| Discipline | Focus | Core Instruments |
+| :--- | :--- | :--- |
+| **AI & Systems Security** | Sandboxed microVMs, canary probing, exfiltration detection | `Python` · `E2B Firecracker` · `Docker` · `Shell` |
+| **Markets & On-Chain** | Perpetuals terminals, smart vaults, autonomous treasury agents | `Solidity` · `TypeScript` · `1inch` · `Base` |
+| **Backend & Restoration** | Legacy codebase recovery, APIs, performance tuning | `Python` · `Rust` · `Linux` · `Git` |
+| **Web & Interfaces** | Minimal editorial UI, real-time telemetry dashboards | `TypeScript` · `JavaScript` · `HTML` · `CSS` · `Figma` |
+
+  <br />
+
+  **Operating Principles**
+  - **Simplicity holds under load.** Remove abstractions that do not earn their complexity.
+  - **Measure before tuning.** Every architectural decision traces back to observed data.
+  - **Build to outlast trends.** Clean interfaces, deterministic builds, and self-contained artifacts.
+
+</details>
+</div>
+
+<br /><br />
+
+<!-- PLATE IV — ANIMATED LIVE CAMPAIGN SURVEY MAP -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tactical-map.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/tactical-map.svg" />
+  <img alt="Fig. IV — Annual Campaign Survey (live 52-week contribution map)" src="./assets/light/tactical-map.svg" width="100%" />
+</picture>
+
+<br /><br />
+
+<!-- PLATE V — FOUR CLICKABLE DISPATCH PLATES -->
+<table border="0" cellspacing="0" cellpadding="6" width="100%">
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="https://github.com/StevenDanielL17">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/dispatch-github.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/light/dispatch-github.svg" />
+          <img alt="GitHub — @StevenDanielL17" src="./assets/light/dispatch-github.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://linkedin.com/in/stevendaniell">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/dispatch-linkedin.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/light/dispatch-linkedin.svg" />
+          <img alt="LinkedIn — in/stevendaniell" src="./assets/light/dispatch-linkedin.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://my-website-wine-pi-32.vercel.app/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/dispatch-portfolio.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/light/dispatch-portfolio.svg" />
+          <img alt="Portfolio — vercel.app" src="./assets/light/dispatch-portfolio.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="mailto:lstevendaniel43@gmail.com">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/dispatch-email.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/light/dispatch-email.svg" />
+          <img alt="Email — lstevendaniel43@gmail.com" src="./assets/light/dispatch-email.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/colophon-rule.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/colophon-rule.svg" />
+  <img alt="Plate V · MMXXVI · End of Monograph · Latest Dispatch" src="./assets/light/colophon-rule.svg" width="100%" />
+</picture>
+
 </div>

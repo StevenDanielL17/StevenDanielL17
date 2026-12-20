@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 180" width="890" height="180" role="img" aria-label="Argus — Real-time perpetuals terminal scoring orderbook pressure, funding extremes, and large trade flow.">
+  <defs>
+    <style>
+      .eyebrow { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8.5px; letter-spacing: 0.24em; fill: #665A4B; }
+      .numeral { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 13px; font-style: italic; fill: #A33325; }
+      .title { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 46px; font-weight: 400; letter-spacing: 0.03em; fill: #1A130F; }
+      .tag { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 13.5px; font-style: italic; letter-spacing: 0.02em; fill: #3F342A; }
+      .meta { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8.8px; letter-spacing: 0.16em; fill: #7D4829; fill-opacity: 0.90; }
+      .stat { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8.8px; letter-spacing: 0.10em; fill: #665A4B; }
+      .glow { animation: headerBreathe 9s ease-in-out infinite alternate; }
+      @keyframes headerBreathe {
+        from { opacity: 0.06; }
+        to   { opacity: 0.14; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .glow { animation: none !important; opacity: 0.14; }
+      }
+    </style>
+    <radialGradient id="rh_glow_argus_light" cx="14%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#D9B98B" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#814128" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F6F0E2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="890" height="180" fill="#F6F0E2"/>
+  <rect class="glow" width="890" height="180" fill="url(#rh_glow_argus_light)"/>
+  <rect x="0.5" y="0.5" width="889" height="179" fill="none" stroke="#4E4333" stroke-width="0.8" stroke-opacity="0.42"/>
+  <rect x="11" y="11" width="868" height="158" fill="none" stroke="#4E4333" stroke-width="0.4" stroke-opacity="0.18"/>
+  <line x1="36" y1="0.8" x2="92" y2="0.8" stroke="#A33325" stroke-width="1.8"/>
+
+  <text x="36" y="40" class="numeral">II.</text>
+  <text x="64" y="39" class="eyebrow">MARKET INTEL  ·  STEVENDANIELL17</text>
+  <text x="854" y="39" text-anchor="end" class="stat">★ 0   ·   ⑂ 0</text>
+
+  <text x="36" y="98" class="title">Argus<tspan fill="#A33325">.</tspan></text>
+  <text x="38" y="124" class="tag">Real-time perpetuals terminal scoring orderbook pressure, funding extremes, and large trade flow.</text>
+
+  <line x1="36" y1="142" x2="854" y2="142" stroke="#4E4333" stroke-width="0.55" stroke-opacity="0.42"/>
+  <text x="36" y="159" class="meta">TS · HTML · JS</text>
+  <text x="854" y="159" text-anchor="end" class="stat">THE IMPERIAL DOSSIER  ·  MMXXVI</text>
+</svg>

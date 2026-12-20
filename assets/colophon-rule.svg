@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 52" width="890" height="52" role="img" aria-label="Plate V — End of Monograph · Latest Dispatch DETONATE DEC 2026">
+  <defs>
+    <style>
+      .col { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 10.5px; font-style: italic; letter-spacing: 0.14em; fill: #9B9482; }
+      .front { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8px; letter-spacing: 0.24em; fill: #6E6150; }
+    </style>
+  </defs>
+  <line x1="16" y1="16" x2="310" y2="16" stroke="#4E4333" stroke-width="0.55" stroke-opacity="0.58"/>
+  <rect x="322" y="14" width="4" height="4" fill="#9E3424"/>
+  <text x="445" y="19.5" text-anchor="middle" class="col">Plate V  ·  MMXXVI  ·  End of Monograph</text>
+  <rect x="564" y="14" width="4" height="4" fill="#9E3424"/>
+  <line x1="580" y1="16" x2="874" y2="16" stroke="#4E4333" stroke-width="0.55" stroke-opacity="0.58"/>
+  <text x="445" y="39" text-anchor="middle" class="front">LATEST DISPATCH  ·  DETONATE  ·  DEC 2026</text>
+</svg>

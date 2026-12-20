@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 192" width="432" height="192" role="img" aria-label="Plate III. pokemon-agent: On-chain autonomous agent whose persona and state evolve dynamically with its Base treasury balance.">
+  <defs>
+    <style>
+      .numeral { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 13.5px; font-style: italic; letter-spacing: 0.08em; fill: #A33325; }
+      .disc { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8px; letter-spacing: 0.22em; fill: #665A4B; }
+      .proj-title { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 26px; font-weight: 400; letter-spacing: 0.025em; fill: #1A130F; }
+      .desc { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 12.8px; letter-spacing: 0.012em; fill: #3F342A; }
+      .tags { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8.6px; letter-spacing: 0.16em; fill: #7D4829; fill-opacity: 0.88; }
+      .stats { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 9.2px; letter-spacing: 0.05em; fill: #665A4B; }
+    </style>
+  </defs>
+  <rect width="432" height="192" fill="#EFE8D8"/>
+  <rect x="0.5" y="0.5" width="431" height="191" fill="none" stroke="#4E4333" stroke-width="0.75" stroke-opacity="0.42"/>
+  <rect x="9" y="9" width="414" height="174" fill="none" stroke="#4E4333" stroke-width="0.4" stroke-opacity="0.18"/>
+  <line x1="28" y1="0.8" x2="62" y2="0.8" stroke="#A33325" stroke-width="1.6"/>
+  <text x="28" y="38" class="numeral">III.</text>
+  <text x="64" y="37" class="disc">AUTONOMOUS AGENT</text>
+  <text x="404" y="37" text-anchor="end" class="stats">★ 1   ·   ⑂ 0</text>
+  <text x="28" y="84" class="proj-title">pokemon-agent</text>
+  <line x1="28" y1="98" x2="66" y2="98" stroke="#A33325" stroke-width="1.15"/>
+  <text x="28" y="124" class="desc">On-chain autonomous agent whose persona and state evolve</text>
+  <text x="28" y="142" class="desc">dynamically with its Base treasury balance.</text>
+  <line x1="28" y1="162" x2="404" y2="162" stroke="#4E4333" stroke-width="0.55" stroke-opacity="0.42"/>
+  <text x="28" y="179" class="tags">PY</text>
+  <text x="404" y="179" text-anchor="end" font-family="Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif" font-size="11.5" fill="#665A4B">↗</text>
+</svg>

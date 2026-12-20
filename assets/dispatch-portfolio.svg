@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 66" width="210" height="66" role="img" aria-label="Portfolio: vercel.app">
+  <defs>
+    <style>
+      .d-lbl { font-family: Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif; font-size: 14.5px; font-weight: 400; letter-spacing: 0.04em; fill: #F6F0E2; }
+      .d-val { font-family: JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace; font-size: 8.6px; letter-spacing: 0.01em; fill: #9B9482; }
+    </style>
+  </defs>
+  <rect width="210" height="66" fill="#0D0A09"/>
+  <line x1="0" y1="0.5" x2="210" y2="0.5" stroke="#4E4333" stroke-width="0.65" stroke-opacity="0.58"/>
+  <line x1="0" y1="65.5" x2="210" y2="65.5" stroke="#4E4333" stroke-width="0.65" stroke-opacity="0.58"/>
+  <line x1="0" y1="0.8" x2="26" y2="0.8" stroke="#9E3424" stroke-width="1.5"/>
+  <g transform="translate(18,24)" fill="none" stroke="#E6CAA9" stroke-width="1.1"><circle cx="9" cy="9" r="7.5"/><ellipse cx="9" cy="9" rx="3.4" ry="7.5"/><line x1="1.6" y1="9" x2="16.4" y2="9"/></g>
+  <text x="46" y="30" class="d-lbl">Portfolio<tspan fill="#9E3424">.</tspan></text>
+  <text x="46" y="47" class="d-val">vercel.app</text>
+  <text x="197" y="37" text-anchor="end" font-family="Palatino Linotype, Book Antiqua, Palatino, Baskerville, Georgia, Times New Roman, serif" font-size="13" fill="#6E6150">↗</text>
+</svg>
