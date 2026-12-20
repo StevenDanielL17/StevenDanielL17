@@ -21,11 +21,11 @@
 
 <br /><br />
 
-<!-- PLATE II — STARK DOCTRINE -->
+<!-- PLATE II — STARK DOCTRINE / DEFINITION -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/doctrine.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/doctrine.svg" />
-  <img alt="Ambition — My enemies are many, my equals are none." src="./assets/light/doctrine.svg" width="100%" />
+  <img alt="Precision — the refusal to add anything that does not strengthen the structure." src="./assets/light/doctrine.svg" width="100%" />
 </picture>
 
 <br />
